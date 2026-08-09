@@ -47,7 +47,7 @@ pip install numpy pandas matplotlib seaborn scikit-learn
 5️⃣ Generate forecasts for wind power output ⚡  
 
 ## 📊 Results  
-The notebook presents visualizations, insights, and model performance comparisons to determine the best forecasting approach.  
+The notebook presents visualization, insights, and model performance comparisons to determine the best forecasting approach.  
 
 ## 👨‍💻 Author  
 **🚀🔥 Arsh**  
